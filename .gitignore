@@ -1,0 +1,9 @@
+# Fichier sensible - jamais commité
+.env
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
