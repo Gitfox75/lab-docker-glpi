@@ -1,5 +1,7 @@
 # Fichier sensible - jamais commité
 .env
+.vscode/
+
 
 # Fichiers système
 .DS_Store
