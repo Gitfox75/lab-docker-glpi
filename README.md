@@ -7,7 +7,7 @@ Stack Docker multi-container GLPI pour le lab AIS.
 | Service | Image | Rôle |
 |---|---|---|
 | glpi | Custom (Debian 12) | Application GLPI 10.0.15 |
-| mariadb | mysql:8.0 | Base de données |
+| mysql | mysql:8.0 | Base de données |
 | redis | redis:7-alpine | Cache session |
 
 ## 📁 Structure
