@@ -28,11 +28,11 @@ lab-docker-glpi/
 
 ### 1. Cloner le repo
 ```bash
-git clone git@github.com:saidpro-lab/lab-docker-glpi.git
-cd lab-docker-glpi
+git clone https://github.com/saidpro-lab/TP-GLPI-V1.git
+cd TP-GLPI-V
 ```
 
-### 2. Configurer les variables
+### 2. Configurer les variables ( ne pas toucher les variables existantes)
 ```bash
 cp .env.example .env
 nano .env
